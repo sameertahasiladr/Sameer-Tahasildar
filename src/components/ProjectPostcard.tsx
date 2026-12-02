@@ -310,9 +310,7 @@ export const ProjectPostcard: React.FC<ProjectPostcardProps> = ({ project, index
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
           ) : (
-            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono bg-[#EFE4D2]/60 dark:bg-[#1A2C46]/60 text-[#4B6366] dark:text-[#A5B6CE]">
-              Creative Capsule Client Project
-            </span>
+           
           )}
 
           {/* Code button rendered only where repo exists */}
