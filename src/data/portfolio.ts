@@ -194,7 +194,7 @@ export const portfolioData: PortfolioData = {
       company: "Risban Pvt. Ltd",
       location: "Margao, Goa",
       station: "Margao Junction",
-      period: "Nov 2025 to Present",
+      period: "Nov 2025 to Nov 2026",
       current: true,
       bulletPoints: [
         "Architected and deployed enterprise CRM solutions with Zoho CRM, Zoho Creator, and Deluge, automating business workflows for multiple live clients.",

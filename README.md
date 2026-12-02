@@ -13,7 +13,7 @@ Designed intentionally to avoid generic dark-mode, purple-gradient, particle-bac
 3. **Live Goa Clock & Status**: Real-time IST clock (`Asia/Kolkata`) displaying current time in Old Goa alongside an active "Open to work" status pill.
 4. **Skills Tide Chart**: Mandovi estuary hydrographic chart with undulating harmonic skill waves for Languages, Frontend, Backend, Databases, Cloud & DevOps, CRM & Automation, and Testing.
 5. **Konkan Train Journey Timeline**: Experience rendered as a route line with railway station markers:
-   - Margao Junction (Risban Pvt. Ltd · Nov 2025 to Present)
+   - Margao Junction (Risban Pvt. Ltd · Nov 2025 to Nov 2026)
    - Chennai Central (Worley Ventures · Jun 2025 to Nov 2025)
    - Verna Outpost (Creative Capsule · Nov 2024 to Apr 2025)
 6. **Postcard Projects**: Interactive cards with slight rotations, authentic postmark franking cancellation seals, and perforated stamps that straighten and elevate on hover.
