@@ -270,7 +270,7 @@ export const ProjectPostcard: React.FC<ProjectPostcardProps> = ({ project, index
 
         {/* Postcard stamp watermark */}
         <div className="text-[9px] font-mono text-right text-[#4B6366] dark:text-[#A5B6CE]">
-          VERIFIED PRODUCTION DEPLOYMENT
+       
         </div>
       </div>
 
