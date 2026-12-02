@@ -269,9 +269,7 @@ export const ProjectPostcard: React.FC<ProjectPostcardProps> = ({ project, index
         </div>
 
         {/* Postcard stamp watermark */}
-        <div className="text-[9px] font-mono text-right text-[#4B6366] dark:text-[#A5B6CE]">
-       
-        </div>
+        <div className="text-[9px] font-mono text-right text-[#4B6366] dark:text-[#A5B6CE]" />
       </div>
 
       {/* Description text */}
@@ -299,7 +297,8 @@ export const ProjectPostcard: React.FC<ProjectPostcardProps> = ({ project, index
 
         {/* Action Buttons */}
         <div className="flex items-center gap-3">
-          {project.liveUrl ? (
+          {/* FIX: removed the empty else branch `: ( )` that broke the build */}
+          {project.liveUrl && (
             <a
               href={project.liveUrl}
               target="_blank"
@@ -309,8 +308,6 @@ export const ProjectPostcard: React.FC<ProjectPostcardProps> = ({ project, index
               <span>Visit Live</span>
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
-          ) : (
-           
           )}
 
           {/* Code button rendered only where repo exists */}
